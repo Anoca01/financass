@@ -1,4 +1,5 @@
-Ana Clara de Paula Neitzling
+Ana Clara de Paula Neutzling
+
 Aplicativo mobile de controle de finanças pessoais desenvolvido com React Native, Expo e Supabase na aula de CODIFICAR APLICAÇÕES DISPOSITIVOS MOVEIS.
 
 Funcionalidades
