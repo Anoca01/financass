@@ -80,3 +80,8 @@ npm run ios      # Para iOS (apenas no macOS)
 2. Escaneie o QR Code que aparece no terminal ou navegador
 
 3. O app será carregado no seu dispositivo!
+
+4. 
+<img width="354" height="634" alt="image3" src="https://github.com/user-attachments/assets/83de5a4e-2748-4b40-a58e-b7f813e4cc60" />
+<img width="356" height="640" alt="image2" src="https://github.com/user-attachments/assets/f831baa7-fddf-4f11-af24-77a6748e80cc" />
+<img width="354" height="631" alt="image (1)" src="https://github.com/user-attachments/assets/d6ce208d-d10f-428d-a189-6db5c7086d51" />
